@@ -1,249 +1,249 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",Opción 1 Copiar
-acestream://8022aea582b70f26965f9f4f1dc362d97e7abe53
+http://127.0.0.1:6878/ace/getstream?infohash=8022aea582b70f26965f9f4f1dc362d97e7abe53
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",Opción 2 Copiar
-acestream://2fa11516a9bc385069a1ba4fe508ef5968ad4c0c
+http://127.0.0.1:6878/ace/getstream?infohash=2fa11516a9bc385069a1ba4fe508ef5968ad4c0c
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",Opción 3 Copiar
-acestream://f7108cd50f7b0a7e673481be096b6b5b2360c6b4
+http://127.0.0.1:6878/ace/getstream?infohash=f7108cd50f7b0a7e673481be096b6b5b2360c6b4
 #EXTINF:-1 tvg-name="Opción 4 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",Opción 4 Copiar
-acestream://5e70d92b0bb5d520867937bd4fb5fb7a5248e938
+http://127.0.0.1:6878/ace/getstream?infohash=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG1.png",Opción 1 Copiar
-acestream://1e5d8d31adec1ec4483d549ed0d082a3bab91499
+http://127.0.0.1:6878/ace/getstream?infohash=1e5d8d31adec1ec4483d549ed0d082a3bab91499
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG1.png",Opción 2 Copiar
-acestream://42c89fd560083de889fa3569f19a3cbd67abbf55
+http://127.0.0.1:6878/ace/getstream?infohash=42c89fd560083de889fa3569f19a3cbd67abbf55
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG2.png",Opción 1 Copiar
-acestream://c631299bad3f278efe2f794e88ecde742003646c
+http://127.0.0.1:6878/ace/getstream?infohash=c631299bad3f278efe2f794e88ecde742003646c
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG2.png",Opción 2 Copiar
-acestream://6b953b17bc380f95252637b6259025e31029f8e1
+http://127.0.0.1:6878/ace/getstream?infohash=6b953b17bc380f95252637b6259025e31029f8e1
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG3.png",Opción 1 Copiar
-acestream://37545fd6ba19ad3886f10ce4dfd80c3cd352cecc
+http://127.0.0.1:6878/ace/getstream?infohash=37545fd6ba19ad3886f10ce4dfd80c3cd352cecc
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ LaLiga (10)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG3.png",Opción 2 Copiar
-acestream://27ab90018da1de108489b2bf9f8d32910de2d797
+http://127.0.0.1:6878/ace/getstream?infohash=27ab90018da1de108489b2bf9f8d32910de2d797
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN LaLiga (3)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png",Opción 1 Copiar
-acestream://7caded8e339118a602730f38becd4c9ec8dc07d5
+http://127.0.0.1:6878/ace/getstream?infohash=7caded8e339118a602730f38becd4c9ec8dc07d5
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN LaLiga (3)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNL2.png",Opción 1 Copiar
-acestream://20f157450b5e2f17bda8bda80a721ed1d59405e3
+http://127.0.0.1:6878/ace/getstream?infohash=20f157450b5e2f17bda8bda80a721ed1d59405e3
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="DAZN LaLiga (3)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNL2.png",Opción 2 Copiar
-acestream://e548a0a080afc9cfe8cda616bdc33d11d2ec3941
+http://127.0.0.1:6878/ace/getstream?infohash=e548a0a080afc9cfe8cda616bdc33d11d2ec3941
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",Opción 1 Copiar
-acestream://013082ea66efb74a3adb774e62d3c9584d71ddda
+http://127.0.0.1:6878/ace/getstream?infohash=013082ea66efb74a3adb774e62d3c9584d71ddda
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",Opción 2 Copiar
-acestream://bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+http://127.0.0.1:6878/ace/getstream?infohash=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",Opción 3 Copiar
-acestream://5c3503694678989bf60972a3aa4b2051feaacbeb
+http://127.0.0.1:6878/ace/getstream?infohash=5c3503694678989bf60972a3aa4b2051feaacbeb
 #EXTINF:-1 tvg-name="Opción 4 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",Opción 4 Copiar
-acestream://0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
+http://127.0.0.1:6878/ace/getstream?infohash=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP1.png",Opción 1 Copiar
-acestream://424065d6d1e52f7aa752d17d8edc3a445ce14923
+http://127.0.0.1:6878/ace/getstream?infohash=424065d6d1e52f7aa752d17d8edc3a445ce14923
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP1.png",Opción 2 Copiar
-acestream://20ab7c1e51902e50549255d12db06ebd87ece587
+http://127.0.0.1:6878/ace/getstream?infohash=20ab7c1e51902e50549255d12db06ebd87ece587
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP2.png",Opción 1 Copiar
-acestream://d3fb8576889bd7740279d4df2b25ad07a6a40d73
+http://127.0.0.1:6878/ace/getstream?infohash=d3fb8576889bd7740279d4df2b25ad07a6a40d73
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP3.png",Opción 1 Copiar
-acestream://c4393902069d6995e7f4e4afeb115a0998c28182
+http://127.0.0.1:6878/ace/getstream?infohash=c4393902069d6995e7f4e4afeb115a0998c28182
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP3.png",Opción 2 Copiar
-acestream://9c3338aa952f86de1be66a2e8f862c250a8283a8
+http://127.0.0.1:6878/ace/getstream?infohash=9c3338aa952f86de1be66a2e8f862c250a8283a8
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP3.png",Opción 3 Copiar
-acestream://09a86f6ae7fd85ebc3b1fb5952959297ffea1c0c
+http://127.0.0.1:6878/ace/getstream?infohash=09a86f6ae7fd85ebc3b1fb5952959297ffea1c0c
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP4.png",Opción 1 Copiar
-acestream://a9c74cf2e0c00730c693e9b528cda85b934cad8c
+http://127.0.0.1:6878/ace/getstream?infohash=a9c74cf2e0c00730c693e9b528cda85b934cad8c
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP4.png",Opción 2 Copiar
-acestream://7edc2edb3978e08f7c3f0c838b5aaa0bdb7e4ca2
+http://127.0.0.1:6878/ace/getstream?infohash=7edc2edb3978e08f7c3f0c838b5aaa0bdb7e4ca2
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP5.png",Opción 1 Copiar
-acestream://97c8615fee99473a37d72f72d40d9837a53a04e8
+http://127.0.0.1:6878/ace/getstream?infohash=97c8615fee99473a37d72f72d40d9837a53a04e8
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP5.png",Opción 2 Copiar
-acestream://4fae12661f51dc030e17429e69d2772442259c5a
+http://127.0.0.1:6878/ace/getstream?infohash=4fae12661f51dc030e17429e69d2772442259c5a
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP5.png",Opción 3 Copiar
-acestream://4ba509ccd971a5d61e97be1b3be390d8da1cb83c
+http://127.0.0.1:6878/ace/getstream?infohash=4ba509ccd971a5d61e97be1b3be390d8da1cb83c
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP6.png",Opción 1 Copiar
-acestream://47c7b8f66f3c9fbc4d630ad0983ed717311694f7
+http://127.0.0.1:6878/ace/getstream?infohash=47c7b8f66f3c9fbc4d630ad0983ed717311694f7
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP6.png",Opción 2 Copiar
-acestream://17b636f1bee348e292a5e3b8b6f406a969a91a83
+http://127.0.0.1:6878/ace/getstream?infohash=17b636f1bee348e292a5e3b8b6f406a969a91a83
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP7.png",Opción 1 Copiar
-acestream://0b14804b2a30443014b6ae7aabc8b0d634d80017
+http://127.0.0.1:6878/ace/getstream?infohash=0b14804b2a30443014b6ae7aabc8b0d634d80017
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP8.png",Opción 1 Copiar
-acestream://06c4aa7c4b864d9a4523bd2499b2c591a163734f
+http://127.0.0.1:6878/ace/getstream?infohash=06c4aa7c4b864d9a4523bd2499b2c591a163734f
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP9.png",Opción 1 Copiar
-acestream://0103373118989085dd0d02667c629ee36d462cb1
+http://127.0.0.1:6878/ace/getstream?infohash=0103373118989085dd0d02667c629ee36d462cb1
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP10.png",Opción 1 Copiar
-acestream://6e12a5849a4edea248ed9c8689e58bd66fc9f8fa
+http://127.0.0.1:6878/ace/getstream?infohash=6e12a5849a4edea248ed9c8689e58bd66fc9f8fa
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Champions (22)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP11.png",Opción 1 Copiar
-acestream://130d37f9a68bd8f29f0d636dcde522a1e91d1cb7
+http://127.0.0.1:6878/ace/getstream?infohash=130d37f9a68bd8f29f0d636dcde522a1e91d1cb7
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Canales lineales DAZN (4)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M1SD.png",Opción 1 Copiar
-acestream://ae3df9af80673891226817f0f8839542745b06e8
+http://127.0.0.1:6878/ace/getstream?infohash=ae3df9af80673891226817f0f8839542745b06e8
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Canales lineales DAZN (4)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",Opción 1 Copiar
-acestream://716a1ac0a0145f58fcf956f4f0f498cda3508a7b
+http://127.0.0.1:6878/ace/getstream?infohash=716a1ac0a0145f58fcf956f4f0f498cda3508a7b
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Canales lineales DAZN (4)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZN3.png",Opción 1 Copiar
-acestream://1a8dec8296b7811b96d8890ab58d50999544d873
+http://127.0.0.1:6878/ace/getstream?infohash=1a8dec8296b7811b96d8890ab58d50999544d873
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Canales lineales DAZN (4)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZN4.png",Opción 1 Copiar
-acestream://3c227be414f842fa42b2df6b1f604a9afe43bcf5
+http://127.0.0.1:6878/ace/getstream?infohash=3c227be414f842fa42b2df6b1f604a9afe43bcf5
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN FÓRMULA 1 (1)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MVF1.png",Opción 1 Copiar
-acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
+http://127.0.0.1:6878/ace/getstream?infohash=b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN MOTOGP (1)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZMOT.png",Opción 1 Copiar
-acestream://a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
+http://127.0.0.1:6878/ace/getstream?infohash=a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",Opción 1 Copiar
-acestream://5f1649df93001f5373f26cd84eab8947b56e1325
+http://127.0.0.1:6878/ace/getstream?infohash=5f1649df93001f5373f26cd84eab8947b56e1325
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",Opción 2 Copiar
-acestream://10d3f7f68c9b95c17cffd9b7780b3a9bb034562e
+http://127.0.0.1:6878/ace/getstream?infohash=10d3f7f68c9b95c17cffd9b7780b3a9bb034562e
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",Opción 3 Copiar
-acestream://744720a95cbbb4a662d54f3491a2d1fd1efdd2cd
+http://127.0.0.1:6878/ace/getstream?infohash=744720a95cbbb4a662d54f3491a2d1fd1efdd2cd
 #EXTINF:-1 tvg-name="Opción 4 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",Opción 4 Copiar
-acestream://cde878817d3373ce77f3e688ce2524bb8f6e4070
+http://127.0.0.1:6878/ace/getstream?infohash=cde878817d3373ce77f3e688ce2524bb8f6e4070
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB2.png",Opción 1 Copiar
-acestream://7519c266bff89c4b733db335a67899bf4f02453f
+http://127.0.0.1:6878/ace/getstream?infohash=7519c266bff89c4b733db335a67899bf4f02453f
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="DAZN LIGA ENDESA (6)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB3.png",Opción 1 Copiar
-acestream://e76e154b96fb32e69f073ea4df9b55ff85c87d8c
+http://127.0.0.1:6878/ace/getstream?infohash=e76e154b96fb32e69f073ea4df9b55ff85c87d8c
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MPLUS.png",Opción 1 Copiar
-acestream://e014ef98625b8ff64d8b9e1b6d306a36b9280627
+http://127.0.0.1:6878/ace/getstream?infohash=e014ef98625b8ff64d8b9e1b6d306a36b9280627
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MPLUS.png",Opción 2 Copiar
-acestream://6dd276db7f56f52974f267d6c6843183bedc142f
+http://127.0.0.1:6878/ace/getstream?infohash=6dd276db7f56f52974f267d6c6843183bedc142f
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MPLUS.png",Opción 3 Copiar
-acestream://c1ed5554ab4df934bd1205fe11d239465355f001
+http://127.0.0.1:6878/ace/getstream?infohash=c1ed5554ab4df934bd1205fe11d239465355f001
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MPLUS2.png",Opción 1 Copiar
-acestream://fbc39d8a9e5d7c9ac6a1438d440104620f54e09c
+http://127.0.0.1:6878/ace/getstream?infohash=fbc39d8a9e5d7c9ac6a1438d440104620f54e09c
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://fastly.mwm-storage.mwmcdn.com/raw_files/30f82210-a95e-4129-a45a-2186c2154a10",Opción 1 Copiar
-acestream://6bbf5785b10048c736ddacba0d0e0ae875996f07
+http://127.0.0.1:6878/ace/getstream?infohash=6bbf5785b10048c736ddacba0d0e0ae875996f07
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",Opción 1 Copiar
-acestream://50670fd16f98f4ba1f261e39a3bd33874e9a77db
+http://127.0.0.1:6878/ace/getstream?infohash=50670fd16f98f4ba1f261e39a3bd33874e9a77db
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",Opción 2 Copiar
-acestream://b65df41ddfe4562f33f8988f4d58be79bf11321d
+http://127.0.0.1:6878/ace/getstream?infohash=b65df41ddfe4562f33f8988f4d58be79bf11321d
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",Opción 3 Copiar
-acestream://1792a194cea01aa30130fc7f2273bcd7b3cb028a
+http://127.0.0.1:6878/ace/getstream?infohash=1792a194cea01aa30130fc7f2273bcd7b3cb028a
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",Opción 1 Copiar
-acestream://a2f781603271943096f36e8b9d9916931ccad6f9
+http://127.0.0.1:6878/ace/getstream?infohash=a2f781603271943096f36e8b9d9916931ccad6f9
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",Opción 1 Copiar
-acestream://b7e45416a5ce54e166b872254c03c7c1d135db6e
+http://127.0.0.1:6878/ace/getstream?infohash=b7e45416a5ce54e166b872254c03c7c1d135db6e
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",Opción 2 Copiar
-acestream://3b26e6c207d6eb36f26028c2ffb9468b796be7fa
+http://127.0.0.1:6878/ace/getstream?infohash=3b26e6c207d6eb36f26028c2ffb9468b796be7fa
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC3.png",Opción 1 Copiar
-acestream://219cb40ab7f6088770545670f0d80c80173d12de
+http://127.0.0.1:6878/ace/getstream?infohash=219cb40ab7f6088770545670f0d80c80173d12de
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC3.png",Opción 2 Copiar
-acestream://dbebe7284da3c2aece3b7a86139852b43f536d82
+http://127.0.0.1:6878/ace/getstream?infohash=dbebe7284da3c2aece3b7a86139852b43f536d82
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC4.png",Opción 1 Copiar
-acestream://35349f2783dd0819689b1ee8808d27239f357772
+http://127.0.0.1:6878/ace/getstream?infohash=35349f2783dd0819689b1ee8808d27239f357772
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC5.png",Opción 1 Copiar
-acestream://982457dc728a264fe192e9f767145201df3f1a72
+http://127.0.0.1:6878/ace/getstream?infohash=982457dc728a264fe192e9f767145201df3f1a72
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLhKwRnBQ8fw20_UpkL-svjJygTscV6Et9Y1nyIgj2KlGbR2FqEDUVXrRGsNkr-4fU7b8-rrls6RCY7WkdBUhdHweSGY8p3G7lfcPPvsUig3c-amPBAHDGl-4O_6KS9bA8KSJOesjkPR1d2Sw1uB3_O7ROjXc_qON0UR7kIhMO2A32EQW27TDHgit_Dew/s512/Primera%20Federacion.png.png",Opción 1 Copiar
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+http://127.0.0.1:6878/ace/getstream?infohash=599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPDEP.png",Opción 1 Copiar
-acestream://a62b1faa6b5a06fda5209668f9eae423f4a3ccc4
+http://127.0.0.1:6878/ace/getstream?infohash=a62b1faa6b5a06fda5209668f9eae423f4a3ccc4
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPDEP.png",Opción 2 Copiar
-acestream://b4e0679a52fe398cda00850236dfdc0ce17631f6
+http://127.0.0.1:6878/ace/getstream?infohash=b4e0679a52fe398cda00850236dfdc0ce17631f6
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPDEP.png",Opción 3 Copiar
-acestream://d89fe597b289bc7cbad08d88a23d47f6f86e5ac4
+http://127.0.0.1:6878/ace/getstream?infohash=d89fe597b289bc7cbad08d88a23d47f6f86e5ac4
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/ARTHUR.png",Opción 1 Copiar
-acestream://9ec7ccfb7542d805ea385d4a910c405040c095ad
+http://127.0.0.1:6878/ace/getstream?infohash=9ec7ccfb7542d805ea385d4a910c405040c095ad
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/ARTHUR.png",Opción 2 Copiar
-acestream://5ddcd1e5b34e20ad39f34e8811be9e1e9ed69b25
+http://127.0.0.1:6878/ace/getstream?infohash=5ddcd1e5b34e20ad39f34e8811be9e1e9ed69b25
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/ARTHUR.png",Opción 3 Copiar
-acestream://7d11e17b9c00716fddd5f27b2a09cc006f09f9b1
+http://127.0.0.1:6878/ace/getstream?infohash=7d11e17b9c00716fddd5f27b2a09cc006f09f9b1
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP2.png",Opción 1 Copiar
-acestream://35120625f51d9df4cb0ab0d5b013c2dd1069dd13
+http://127.0.0.1:6878/ace/getstream?infohash=35120625f51d9df4cb0ab0d5b013c2dd1069dd13
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP2.png",Opción 2 Copiar
-acestream://a93f8769ca7272172c8928ebb0c1a94a31f79b13
+http://127.0.0.1:6878/ace/getstream?infohash=a93f8769ca7272172c8928ebb0c1a94a31f79b13
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP2.png",Opción 3 Copiar
-acestream://8f2c083e288044e276092520c3bf30c9ed51d006
+http://127.0.0.1:6878/ace/getstream?infohash=8f2c083e288044e276092520c3bf30c9ed51d006
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP3.png",Opción 1 Copiar
-acestream://84cdbf81d3ca40d155291d832e47a7649bb2ecaf
+http://127.0.0.1:6878/ace/getstream?infohash=84cdbf81d3ca40d155291d832e47a7649bb2ecaf
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP11.png",Opción 1 Copiar
-acestream://db49a430c163321716ea698a81033f6324a94197
+http://127.0.0.1:6878/ace/getstream?infohash=db49a430c163321716ea698a81033f6324a94197
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP11.png",Opción 2 Copiar
-acestream://2c977d4c3ba3ccde68f6bab9d3f4f1d245eb6b6d
+http://127.0.0.1:6878/ace/getstream?infohash=2c977d4c3ba3ccde68f6bab9d3f4f1d245eb6b6d
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MULTI8.png",Opción 1 Copiar
-acestream://0d1083284f941eb10201ad06c0ed59192a106909
+http://127.0.0.1:6878/ace/getstream?infohash=0d1083284f941eb10201ad06c0ed59192a106909
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Otros (30)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MULTI6.png",Opción 1 Copiar
-acestream://06de25c5fd07a092eff7a5df648c72220b4b4795
+http://127.0.0.1:6878/ace/getstream?infohash=06de25c5fd07a092eff7a5df648c72220b4b4795
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Eurosport (5)" tvg-logo="https://e7.pngegg.com/pngimages/350/883/png-clipart-eurosport-1-eurosport-2-television-channel-1-euro-television-blue-thumbnail.png",Opción 1 Copiar
-acestream://a69ee34b6a1760accab78b709c80e86b16a1399f
+http://127.0.0.1:6878/ace/getstream?infohash=a69ee34b6a1760accab78b709c80e86b16a1399f
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Eurosport (5)" tvg-logo="https://e7.pngegg.com/pngimages/350/883/png-clipart-eurosport-1-eurosport-2-television-channel-1-euro-television-blue-thumbnail.png",Opción 2 Copiar
-acestream://64753ffd1200963be82cd6d88433f973704b8dec
+http://127.0.0.1:6878/ace/getstream?infohash=64753ffd1200963be82cd6d88433f973704b8dec
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Eurosport (5)" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Opción 1 Copiar
-acestream://74a8260e43eff7e9744b2172acaf69d21086b87a
+http://127.0.0.1:6878/ace/getstream?infohash=74a8260e43eff7e9744b2172acaf69d21086b87a
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Eurosport (5)" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Opción 2 Copiar
-acestream://dcac625dde00526ecad5a0f8b82cd823167a833d
+http://127.0.0.1:6878/ace/getstream?infohash=dcac625dde00526ecad5a0f8b82cd823167a833d
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Eurosport (5)" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Opción 3 Copiar
-acestream://47b8132d8b6e7989eac9506666cdebc3069b53fb
+http://127.0.0.1:6878/ace/getstream?infohash=47b8132d8b6e7989eac9506666cdebc3069b53fb
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS.png",Opción 1 Copiar
-acestream://0f4f74f96665bb91b7aa55df523a67b2bd81e106
+http://127.0.0.1:6878/ace/getstream?infohash=0f4f74f96665bb91b7aa55df523a67b2bd81e106
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS.png",Opción 2 Copiar
-acestream://04d211f0579c2313cb8399fd69bf0954b29b9730
+http://127.0.0.1:6878/ace/getstream?infohash=04d211f0579c2313cb8399fd69bf0954b29b9730
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS.png",Opción 3 Copiar
-acestream://2c047641e547886820d08db683278d2c9b863277
+http://127.0.0.1:6878/ace/getstream?infohash=2c047641e547886820d08db683278d2c9b863277
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS2.png",Opción 1 Copiar
-acestream://cecd9f92ffb82633cfb6aabd9a04161bac6eeaa7
+http://127.0.0.1:6878/ace/getstream?infohash=cecd9f92ffb82633cfb6aabd9a04161bac6eeaa7
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS2.png",Opción 2 Copiar
-acestream://497712562a3f9458f10bd1a570435b687efc2c6a
+http://127.0.0.1:6878/ace/getstream?infohash=497712562a3f9458f10bd1a570435b687efc2c6a
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS3.png",Opción 1 Copiar
-acestream://d3d72582e2fd665658700cedb13ccec4572485dc
+http://127.0.0.1:6878/ace/getstream?infohash=d3d72582e2fd665658700cedb13ccec4572485dc
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS3.png",Opción 2 Copiar
-acestream://0484206e275b7f794d6c40beaf4170403e143358
+http://127.0.0.1:6878/ace/getstream?infohash=0484206e275b7f794d6c40beaf4170403e143358
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS4.png",Opción 1 Copiar
-acestream://a4b1b0a338a18d9b1e2049eb57e99e702399095d
+http://127.0.0.1:6878/ace/getstream?infohash=a4b1b0a338a18d9b1e2049eb57e99e702399095d
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="LaLiga Hypermotion (9)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS5.png",Opción 1 Copiar
-acestream://d717a61577e7a0495a31b3da9c5e1e27902df485
+http://127.0.0.1:6878/ace/getstream?infohash=d717a61577e7a0495a31b3da9c5e1e27902df485
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/76/Fox_UFC_logo.jpg",Opción 1 Copiar
-acestream://ade70f2c51cca519a4d8de1bb181af6e8532e1e1
+http://127.0.0.1:6878/ace/getstream?infohash=ade70f2c51cca519a4d8de1bb181af6e8532e1e1
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/960px-UFC_Fight_Pass_Logo.svg.png",Opción 1 Copiar
-acestream://e935c5bbad7af4af6c88b59c8e6cccbb99fb1bde
+http://127.0.0.1:6878/ace/getstream?infohash=e935c5bbad7af4af6c88b59c8e6cccbb99fb1bde
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/UFC_Fight_Pass_Logo.svg/960px-UFC_Fight_Pass_Logo.svg.png",Opción 2 Copiar
-acestream://477b3ea6be34bfd669cc35c5cdff8b18a3ad79f8
+http://127.0.0.1:6878/ace/getstream?infohash=477b3ea6be34bfd669cc35c5cdff8b18a3ad79f8
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d2/NBA_TV.svg",Opción 1 Copiar
-acestream://b0f64a40f333ef5cc02c2b6d4a8c3f4b73dd8073
+http://127.0.0.1:6878/ace/getstream?infohash=b0f64a40f333ef5cc02c2b6d4a8c3f4b73dd8073
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOLF+.png",Opción 1 Copiar
-acestream://f86cf8f3a2818f187493438758786c9159c16cd0
+http://127.0.0.1:6878/ace/getstream?infohash=f86cf8f3a2818f187493438758786c9159c16cd0
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Otros deportes (14)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOLF+.png",Opción 2 Copiar
-acestream://8f94e4c9f9636ad3437f609c6063e67b54d72e06
+http://127.0.0.1:6878/ace/getstream?infohash=8f94e4c9f9636ad3437f609c6063e67b54d72e06
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOLF2.png",Opción 1 Copiar
-acestream://7b6993bbb91f490bb57b4a8412015df708b0bd5f
+http://127.0.0.1:6878/ace/getstream?infohash=7b6993bbb91f490bb57b4a8412015df708b0bd5f
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://play-lh.googleusercontent.com/yGC9brvzJBdkj8D2iyr1FmtE2FOM4myhn83rWR1DsJR4jXBwpQSHa7OkS9Q1_XVqQGl-",Opción 1 Copiar
-acestream://69b38151739f9963017f7b5ee5f16e4961a18af7
+http://127.0.0.1:6878/ace/getstream?infohash=69b38151739f9963017f7b5ee5f16e4961a18af7
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/250px-Tennis_Channel_logo.svg.png",Opción 1 Copiar
-acestream://ef8434742dcf69167e81d376fa7746cd1a3a9376
+http://127.0.0.1:6878/ace/getstream?infohash=ef8434742dcf69167e81d376fa7746cd1a3a9376
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOL.png",Opción 1 Copiar
-acestream://9fb99c40a2c45d5c5342b30626eb56140f980612
+http://127.0.0.1:6878/ace/getstream?infohash=9fb99c40a2c45d5c5342b30626eb56140f980612
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Otros deportes (14)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOL.png",Opción 2 Copiar
-acestream://b2d560741c006fc5e4a42412bb52dbd25a6a4a3a
+http://127.0.0.1:6878/ace/getstream?infohash=b2d560741c006fc5e4a42412bb52dbd25a6a4a3a
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png",Opción 1 Copiar
-acestream://58e454d067b9e25e40f3c62b3430b55ef6fead09
+http://127.0.0.1:6878/ace/getstream?infohash=58e454d067b9e25e40f3c62b3430b55ef6fead09
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png",Opción 2 Copiar
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
+http://127.0.0.1:6878/ace/getstream?infohash=bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
 #EXTINF:-1 tvg-name="Opción 3 Copiar" group-title="Otros deportes (14)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png",Opción 3 Copiar
-acestream://118416583faa3fb4f03800173429b6b844b43a52
+http://127.0.0.1:6878/ace/getstream?infohash=118416583faa3fb4f03800173429b6b844b43a52
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPACCI.png",Opción 1 Copiar
-acestream://f3a6d058791f0818a3301f9d5eeb60cfb54d905d
+http://127.0.0.1:6878/ace/getstream?infohash=f3a6d058791f0818a3301f9d5eeb60cfb54d905d
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DCESP.png",Opción 1 Copiar
-acestream://f4e37b63fb042d90528585741a39851af543deca
+http://127.0.0.1:6878/ace/getstream?infohash=f4e37b63fb042d90528585741a39851af543deca
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MCLAS.png",Opción 1 Copiar
-acestream://6462c8f65fcaa6e4fc874fef8d1e45bb7a7e6bae
+http://127.0.0.1:6878/ace/getstream?infohash=6462c8f65fcaa6e4fc874fef8d1e45bb7a7e6bae
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPCOME.png",Opción 1 Copiar
-acestream://e8cd9088fee41413df360e4539c9e7184a63ffcb
+http://127.0.0.1:6878/ace/getstream?infohash=e8cd9088fee41413df360e4539c9e7184a63ffcb
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPCOME.png",Opción 2 Copiar
-acestream://28e3a4ee2f3d9876435c534a49e34e1a4ced0f12
+http://127.0.0.1:6878/ace/getstream?infohash=28e3a4ee2f3d9876435c534a49e34e1a4ced0f12
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MDOC.png",Opción 1 Copiar
-acestream://6317bdcbe852dce829e5c647cce4da04a7dcb7f5
+http://127.0.0.1:6878/ace/getstream?infohash=6317bdcbe852dce829e5c647cce4da04a7dcb7f5
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPCOLE.png",Opción 1 Copiar
-acestream://a6de6a4977d7801bbddc9c7739d822f4beb358ae
+http://127.0.0.1:6878/ace/getstream?infohash=a6de6a4977d7801bbddc9c7739d822f4beb358ae
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MV1.png",Opción 1 Copiar
-acestream://007a97a0aff68eb9a76f7fb9d9643b1532ab0803
+http://127.0.0.1:6878/ace/getstream?infohash=007a97a0aff68eb9a76f7fb9d9643b1532ab0803
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MV1.png",Opción 2 Copiar
-acestream://fe6dead974cebbb7626458a763ff0e2150dffbe0
+http://127.0.0.1:6878/ace/getstream?infohash=fe6dead974cebbb7626458a763ff0e2150dffbe0
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MORIG.png",Opción 1 Copiar
-acestream://60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
+http://127.0.0.1:6878/ace/getstream?infohash=60a59a6259b6d4cb5b826e1847cd0af0a7ecc1ce
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="Movistar+ Cine, Documentales y Series (11)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MHITS.png",Opción 1 Copiar
-acestream://0bb012ac0e815b413831687a4a9b61777b3338f4
+http://127.0.0.1:6878/ace/getstream?infohash=0bb012ac0e815b413831687a4a9b61777b3338f4
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/TVE.png",Opción 1 Copiar
-acestream://cb30660072bb53c127892a0933e8c2d0c31ca297
+http://127.0.0.1:6878/ace/getstream?infohash=cb30660072bb53c127892a0933e8c2d0c31ca297
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/LA2.png",Opción 1 Copiar
-acestream://29e1ca2022b63b1c0e62738c5470b4d44a6f483a
+http://127.0.0.1:6878/ace/getstream?infohash=29e1ca2022b63b1c0e62738c5470b4d44a6f483a
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/LA2.png",Opción 2 Copiar
-acestream://445b590ac4beb69c4e3c7bc81521f561c21c5498
+http://127.0.0.1:6878/ace/getstream?infohash=445b590ac4beb69c4e3c7bc81521f561c21c5498
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/TDEP.png",Opción 1 Copiar
-acestream://b9d34d8912fcd31135ea413ab94ba15ed1a459bb
+http://127.0.0.1:6878/ace/getstream?infohash=b9d34d8912fcd31135ea413ab94ba15ed1a459bb
 #EXTINF:-1 tvg-name="Opción 2 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/TDEP.png",Opción 2 Copiar
-acestream://d2242470d11e5ea9b9342ac16bbff3505796eca5
+http://127.0.0.1:6878/ace/getstream?infohash=d2242470d11e5ea9b9342ac16bbff3505796eca5
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/A3.png",Opción 1 Copiar
-acestream://f9d2a6d5da8d1f2423a0b6ed0047636a728040e9
+http://127.0.0.1:6878/ace/getstream?infohash=f9d2a6d5da8d1f2423a0b6ed0047636a728040e9
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/T5.png",Opción 1 Copiar
-acestream://c07a46983e5637c3df9d03729e7b42df446ce235
+http://127.0.0.1:6878/ace/getstream?infohash=c07a46983e5637c3df9d03729e7b42df446ce235
 #EXTINF:-1 tvg-name="Opción 1 Copiar" group-title="TDT (8)" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/C4.png",Opción 1 Copiar
-acestream://d631dd998e0c989a944ee8752753a92b51387d22
+http://127.0.0.1:6878/ace/getstream?infohash=d631dd998e0c989a944ee8752753a92b51387d22
