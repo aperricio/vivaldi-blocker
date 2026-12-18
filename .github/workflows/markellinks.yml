@@ -1,0 +1,64 @@
+name: Actualizar lista MarkelLinks
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Todos los días a las 06:23 UTC (07:23 en España peninsular en invierno).
+    - cron: "23 6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-markellinks
+  cancel-in-progress: false
+
+jobs:
+  generar-lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v6
+
+      - name: Preparar Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Playwright
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Ejecutar scraper
+        run: python markellinks_to_m3u_playwright.py
+
+      - name: Validar y preparar ml.m3u
+        run: |
+          if [ ! -s playlist.m3u ]; then
+            echo "::error::El scraper no ha creado playlist.m3u o está vacío."
+            exit 1
+          fi
+
+          if ! grep -q '^#EXTINF' playlist.m3u; then
+            echo "::error::La lista generada no contiene entradas #EXTINF. Se conserva la ml.m3u anterior."
+            exit 1
+          fi
+
+          cp playlist.m3u ml.m3u
+
+      - name: Publicar ml.m3u en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ml.m3u
+
+          if git diff --cached --quiet; then
+            echo "ml.m3u no ha cambiado; no hay nada que publicar."
+          else
+            git commit -m "Actualizar ml.m3u desde MarkelLinks"
+            git push
+          fi
