@@ -34,7 +34,7 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Ejecutar scraper
-        run: python markellinks_to_m3u_playwright.py
+        run: python markellinks_to_m3u_playwright.py --output playlist.m3u
 
       - name: Validar y preparar ml.m3u
         run: |
