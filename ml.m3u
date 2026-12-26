@@ -74,8 +74,6 @@ http://127.0.0.1:6878/ace/getstream?id=130d37f9a68bd8f29f0d636dcde522a1e91d1cb7
 #EXTINF:-1 tvg-name="DAZN 1" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M1SD.png",DAZN 1
 http://127.0.0.1:6878/ace/getstream?id=c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-name="DAZN 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",DAZN 2
-http://127.0.0.1:6878/ace/getstream?id=6e904462be06833545511759daeea780cac0e162
-#EXTINF:-1 tvg-name="DAZN 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",DAZN 2
 http://127.0.0.1:6878/ace/getstream?id=9a7b56dbb2552601c57db8c7c5e31fd10a399275
 #EXTINF:-1 tvg-name="DAZN 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",DAZN 2
 http://127.0.0.1:6878/ace/getstream?id=bb2d66e9e35c23e2b0d5e5eec1c9b3ede4296bdc
@@ -98,7 +96,11 @@ http://127.0.0.1:6878/ace/getstream?id=04fba960cad236ae3d66f8b7c6f8beac3435f692
 #EXTINF:-1 tvg-name="DAZN MotoGP" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZMOT.png",DAZN MotoGP
 http://127.0.0.1:6878/ace/getstream?id=cb87a944bed624d2686be2a714a23770352c7482
 #EXTINF:-1 tvg-name="DAZN Baloncesto" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",DAZN Baloncesto
+http://127.0.0.1:6878/ace/getstream?id=22943e7a224103e65392c36866f1a82376c81345
+#EXTINF:-1 tvg-name="DAZN Baloncesto" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",DAZN Baloncesto
 http://127.0.0.1:6878/ace/getstream?id=0d3b8b72a2f977a96a12844f37f77813c156b89c
+#EXTINF:-1 tvg-name="DAZN Baloncesto 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB2.png",DAZN Baloncesto 2
+http://127.0.0.1:6878/ace/getstream?id=93524b3f52055763a311b2683632bb48bf1cdd65
 #EXTINF:-1 tvg-name="DAZN Baloncesto 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB2.png",DAZN Baloncesto 2
 http://127.0.0.1:6878/ace/getstream?id=e02c30c1dc3d5f95efd87042c563227e7340a981
 #EXTINF:-1 tvg-name="DAZN Baloncesto 3" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB3.png",DAZN Baloncesto 3
@@ -119,8 +121,6 @@ http://127.0.0.1:6878/ace/getstream?id=6bbf5785b10048c736ddacba0d0e0ae875996f07
 http://127.0.0.1:6878/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90dd91
 #EXTINF:-1 tvg-name="M+ Vamos" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
 http://127.0.0.1:6878/ace/getstream?id=fa27fd3ba40af20d48b85f1c822a5c9f7dbdc7d7
-#EXTINF:-1 tvg-name="M+ Vamos" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
-http://127.0.0.1:6878/ace/getstream?id=266cd93a10004f8ed2e3d47c1008eb91d62b8d74
 #EXTINF:-1 tvg-name="M+ Baloncesto" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",M+ Baloncesto
 http://127.0.0.1:6878/ace/getstream?id=3d4a0549e7812c22cedcb1d79a79064a17fb7636
 #EXTINF:-1 tvg-name="M+ Baloncesto 2" group-title="Markel Links" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",M+ Baloncesto 2
