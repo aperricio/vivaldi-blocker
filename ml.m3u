@@ -86,9 +86,7 @@ http://127.0.0.1:6878/ace/getstream?id=1c5268027b75c59b8df4bebd4cc66ea2355086ed
 #EXTINF:-1 tvg-name="M+ Vamos" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
 http://127.0.0.1:6878/ace/getstream?id=e88d527a51ec7de63cc9383f16ff4fd94dde2de5
 #EXTINF:-1 tvg-name="M+ Baloncesto" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",M+ Baloncesto
-http://127.0.0.1:6878/ace/getstream?id=6f590bae3fe933824feb8bf41a796dd40eb3005c
-#EXTINF:-1 tvg-name="M+ Baloncesto" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",M+ Baloncesto
-http://127.0.0.1:6878/ace/getstream?id=fc4d2f173a9d9f1c6b6a5a0372667c044951f3f4
+http://127.0.0.1:6878/ace/getstream?id=1377d30f3fd9b4f6fbfb69b9bae4035174c1effe
 #EXTINF:-1 tvg-name="M+ Baloncesto 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",M+ Baloncesto 2
 http://127.0.0.1:6878/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
 #EXTINF:-1 tvg-name="M+ Baloncesto 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC3.png",M+ Baloncesto 3
