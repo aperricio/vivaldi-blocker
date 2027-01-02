@@ -1,14 +1,24 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="M+ LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",M+ LALIGA
-http://127.0.0.1:6878/ace/getstream?id=f790a5051360b7cb08037afeebc561fa602e79e9
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
+#EXTINF:-1 tvg-name="M+ LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGA.png",M+ LALIGA
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
 #EXTINF:-1 tvg-name="M+ LALIGA 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG1.png",M+ LALIGA 2
-http://127.0.0.1:6878/ace/getstream?id=15790b6889e74ba5fa887ae4a4881ddfabc0f05f
+http://127.0.0.1:6878/ace/getstream?id=1befd0f3928d893baf047534c68a088e06c2af3f
 #EXTINF:-1 tvg-name="M+ LALIGA 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG2.png",M+ LALIGA 3
 http://127.0.0.1:6878/ace/getstream?id=b1530077323ff261931445f829c3f81e50c629a4
 #EXTINF:-1 tvg-name="M+ LALIGA 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG3.png",M+ LALIGA 4
 http://127.0.0.1:6878/ace/getstream?id=9d4be936ff7b8afb564a56451fa0d26f0c9e8296
+#EXTINF:-1 tvg-name="M+ LALIGA 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIG3.png",M+ LALIGA 4
+http://127.0.0.1:6878/ace/getstream?id=43bff902f5caee547b0efa9e409e0ec5baaf4952
 #EXTINF:-1 tvg-name="DAZN LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png",DAZN LALIGA
-http://127.0.0.1:6878/ace/getstream?id=9586d1349312c0e7dd9090d6218f84f9f65392ad
+http://127.0.0.1:6878/ace/getstream?id=01c52b5bb76beab34cf2c72112c5e0911007cedc
+#EXTINF:-1 tvg-name="DAZN LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png",DAZN LALIGA
+http://127.0.0.1:6878/ace/getstream?id=249d1232183e723e026f7ec51023c5822256e3ce
+#EXTINF:-1 tvg-name="DAZN LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png",DAZN LALIGA
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
+#EXTINF:-1 tvg-name="DAZN LALIGA" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNLI.png",DAZN LALIGA
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 #EXTINF:-1 tvg-name="DAZN LALIGA 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZNL2.png",DAZN LALIGA 2
 http://127.0.0.1:6878/ace/getstream?id=d0d124e4974dca075154ccaf94e26b6be01b98ae
 #EXTINF:-1 tvg-name="M+ L. de Campeones" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",M+ L. de Campeones
@@ -20,25 +30,25 @@ http://127.0.0.1:6878/ace/getstream?id=5ff2b3e747cab7934d96df3f60e91703596130b0
 #EXTINF:-1 tvg-name="M+ L. de Campeones" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAPIO.png",M+ L. de Campeones
 http://127.0.0.1:6878/ace/getstream?id=10004a01b4ea9b0b8e83638108599c2c37ec649d
 #EXTINF:-1 tvg-name="M+ L. de Campeones 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP1.png",M+ L. de Campeones 2
-http://127.0.0.1:6878/ace/getstream?id=8afa30189f487b1d0a9a884a40836c3b2828a955
+http://127.0.0.1:6878/ace/getstream?id=e062d4e51c1f0d3782cf70d26b78be84dea7fbca
 #EXTINF:-1 tvg-name="M+ L. de Campeones 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP2.png",M+ L. de Campeones 3
-http://127.0.0.1:6878/ace/getstream?id=b37bc36a5a0e57b82b6be37bddd2128e88511078
+http://127.0.0.1:6878/ace/getstream?id=a5c2136439bfaaf78090fe21ee74bdc8b0ab8958
+#EXTINF:-1 tvg-name="M+ L. de Campeones 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP2.png",M+ L. de Campeones 3
+http://127.0.0.1:6878/ace/getstream?id=543cea141a0a9684d545c0d27d53d99d8508ff1d
+#EXTINF:-1 tvg-name="M+ L. de Campeones 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP2.png",M+ L. de Campeones 3
+http://127.0.0.1:6878/ace/getstream?id=f369e4686e197bc319a1c168d8dbd9d506c42e81
 #EXTINF:-1 tvg-name="M+ L. de Campeones 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP3.png",M+ L. de Campeones 4
 http://127.0.0.1:6878/ace/getstream?id=ddc18c5c32879f570233c8690faf8de6cf6409c2
 #EXTINF:-1 tvg-name="M+ L. de Campeones 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP4.png",M+ L. de Campeones 5
-http://127.0.0.1:6878/ace/getstream?id=dcab5779d2deeab0e7345315e96a823aea8e7503
-#EXTINF:-1 tvg-name="M+ L. de Campeones 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP4.png",M+ L. de Campeones 5
-http://127.0.0.1:6878/ace/getstream?id=bdbc342a64c441ef5a70627f1203cdb60e7ecb60
-#EXTINF:-1 tvg-name="M+ L. de Campeones 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP4.png",M+ L. de Campeones 5
-http://127.0.0.1:6878/ace/getstream?id=475dd7189d0024a0db38c8e4a06ea049f8f1b33c
+http://127.0.0.1:6878/ace/getstream?id=78677f634a376e2a1a89e5e09c72e2e097671c2e
 #EXTINF:-1 tvg-name="M+ L. de Campeones 6" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP5.png",M+ L. de Campeones 6
-http://127.0.0.1:6878/ace/getstream?id=7d4b064c020462e12b47c3f498cc2811d746449e
+http://127.0.0.1:6878/ace/getstream?id=200b8a9c1512c13403932ec0e87c3f9088b9d281
 #EXTINF:-1 tvg-name="M+ L. de Campeones 7" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP6.png",M+ L. de Campeones 7
-http://127.0.0.1:6878/ace/getstream?id=5433aa526d56c3bf896e14cfe909a549129542d7
-#EXTINF:-1 tvg-name="M+ L. de Campeones 7" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP6.png",M+ L. de Campeones 7
-http://127.0.0.1:6878/ace/getstream?id=290e42daf0c9b1f7e5eb5de4b6c0a0f313a95fdb
+http://127.0.0.1:6878/ace/getstream?id=d60f8f3fd0145821e63d6276f6b4a4e93c1059bc
 #EXTINF:-1 tvg-name="M+ L. de Campeones 8" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP7.png",M+ L. de Campeones 8
 http://127.0.0.1:6878/ace/getstream?id=5bc3238dba9a1b3331438f8a73636204bede9fd4
+#EXTINF:-1 tvg-name="M+ L. de Campeones 8" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP7.png",M+ L. de Campeones 8
+http://127.0.0.1:6878/ace/getstream?id=335b177ddabf03f562accfaa9c684fe741b269a9
 #EXTINF:-1 tvg-name="M+ L. de Campeones 9" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP8.png",M+ L. de Campeones 9
 http://127.0.0.1:6878/ace/getstream?id=ba9c6f88020271ffc7e04034e9e97e4bd8312ae5
 #EXTINF:-1 tvg-name="M+ L. de Campeones 10" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP9.png",M+ L. de Campeones 10
@@ -49,22 +59,24 @@ http://127.0.0.1:6878/ace/getstream?id=6e12a5849a4edea248ed9c8689e58bd66fc9f8fa
 http://127.0.0.1:6878/ace/getstream?id=130d37f9a68bd8f29f0d636dcde522a1e91d1cb7
 #EXTINF:-1 tvg-name="DAZN 1" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M1SD.png",DAZN 1
 http://127.0.0.1:6878/ace/getstream?id=96d92d5aac52b606c423a1353e46a3640e6f1a9f
-#EXTINF:-1 tvg-name="DAZN 1" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M1SD.png",DAZN 1
-http://127.0.0.1:6878/ace/getstream?id=77e3c39f1fcffe979c16edc1d1a3b25ed7aa54a1
 #EXTINF:-1 tvg-name="DAZN 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",DAZN 2
 http://127.0.0.1:6878/ace/getstream?id=8800c9caefe80f98927c29697b0510b7c52778a2
+#EXTINF:-1 tvg-name="DAZN 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/M2SD.png",DAZN 2
+http://127.0.0.1:6878/ace/getstream?id=47160ba2811b9704d0f23c75d75ce55b19e551ab
 #EXTINF:-1 tvg-name="DAZN 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZN3.png",DAZN 3
 http://127.0.0.1:6878/ace/getstream?id=97239e41ac9557a57522f5f6425d7628858629af
 #EXTINF:-1 tvg-name="DAZN 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZN4.png",DAZN 4
 http://127.0.0.1:6878/ace/getstream?id=428f75781b551b2afc7dfb0974ac225345870b06
 #EXTINF:-1 tvg-name="DAZN F1" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MVF1.png",DAZN F1
-http://127.0.0.1:6878/ace/getstream?id=dd50ca6419731c65bbe7dd407cf90a3195d390dd
+http://127.0.0.1:6878/ace/getstream?id=c8b82c3c359087ff13821e5f5d9b2c9b8bc07434
+#EXTINF:-1 tvg-name="DAZN F1" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MVF1.png",DAZN F1
+http://127.0.0.1:6878/ace/getstream?id=17473e40117baa71d5bd506d8ccca8f08767b2a7
 #EXTINF:-1 tvg-name="DAZN MotoGP" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZMOT.png",DAZN MotoGP
-http://127.0.0.1:6878/ace/getstream?id=ccea52824a8bc330ea755ae6683859440e386a26
+http://127.0.0.1:6878/ace/getstream?id=80c3f1bc482855b79b8cee682ac3b73baad37845
 #EXTINF:-1 tvg-name="DAZN MotoGP" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZMOT.png",DAZN MotoGP
-http://127.0.0.1:6878/ace/getstream?id=53a63928d77bde1397ee2c7e6f6ba3756269e6d4
+http://127.0.0.1:6878/ace/getstream?id=cf98a31a3cdd21f97dffa3fc6fcefb15ecbe1fed
 #EXTINF:-1 tvg-name="DAZN MotoGP" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZMOT.png",DAZN MotoGP
-http://127.0.0.1:6878/ace/getstream?id=2cda57a1273b84b1cf0a68c0626a3f3df4db49c4
+http://127.0.0.1:6878/ace/getstream?id=b47ee844e2cc492fcc23a7b129dccf579783c44a
 #EXTINF:-1 tvg-name="DAZN Baloncesto" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZBA.png",DAZN Baloncesto
 http://127.0.0.1:6878/ace/getstream?id=e64429a23bedfd8b5b773550a9893bf4e678c8fb
 #EXTINF:-1 tvg-name="DAZN Baloncesto 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/DAZB2.png",DAZN Baloncesto 2
@@ -84,27 +96,35 @@ http://127.0.0.1:6878/ace/getstream?id=6bbf5785b10048c736ddacba0d0e0ae875996f07
 #EXTINF:-1 tvg-name="M+ Vamos" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
 http://127.0.0.1:6878/ace/getstream?id=1c5268027b75c59b8df4bebd4cc66ea2355086ed
 #EXTINF:-1 tvg-name="M+ Vamos" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
+http://127.0.0.1:6878/ace/getstream?id=26b1981310b1580d67744bdff86f1a23199cf8c3
+#EXTINF:-1 tvg-name="M+ Vamos" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/VAMOSD.png",M+ Vamos
 http://127.0.0.1:6878/ace/getstream?id=e88d527a51ec7de63cc9383f16ff4fd94dde2de5
 #EXTINF:-1 tvg-name="M+ Baloncesto" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",M+ Baloncesto
-http://127.0.0.1:6878/ace/getstream?id=1377d30f3fd9b4f6fbfb69b9bae4035174c1effe
+http://127.0.0.1:6878/ace/getstream?id=6f590bae3fe933824feb8bf41a796dd40eb3005c
+#EXTINF:-1 tvg-name="M+ Baloncesto" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALCT.png",M+ Baloncesto
+http://127.0.0.1:6878/ace/getstream?id=fc4d2f173a9d9f1c6b6a5a0372667c044951f3f4
+#EXTINF:-1 tvg-name="M+ Baloncesto 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",M+ Baloncesto 2
+http://127.0.0.1:6878/ace/getstream?id=256a5344311ffe6b422d9b37eb0f3c72e2d8a596
 #EXTINF:-1 tvg-name="M+ Baloncesto 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC2.png",M+ Baloncesto 2
 http://127.0.0.1:6878/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
 #EXTINF:-1 tvg-name="M+ Baloncesto 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC3.png",M+ Baloncesto 3
 http://127.0.0.1:6878/ace/getstream?id=1f27d3db59045af121e4d8ffdf38b2ff71f75bdb
 #EXTINF:-1 tvg-name="M+ Baloncesto 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC4.png",M+ Baloncesto 4
-http://127.0.0.1:6878/ace/getstream?id=d0fffa32d4e5c65caa3e7e7019e37d83066ad2ed
+http://127.0.0.1:6878/ace/getstream?id=70bc746882e684d6db74c24b9b2672c8aab471d8
+#EXTINF:-1 tvg-name="M+ Baloncesto 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC5.png",M+ Baloncesto 5
+http://127.0.0.1:6878/ace/getstream?id=ba9f34238f68ab42bef2098f0a8f0d5fec4994e5
 #EXTINF:-1 tvg-name="M+ Baloncesto 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MBALC5.png",M+ Baloncesto 5
 http://127.0.0.1:6878/ace/getstream?id=ec28a638349fc7f34a11bae7c55e8f06c3e7ed8c
 #EXTINF:-1 tvg-name="Primera Federación" group-title="ENLACES" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLhKwRnBQ8fw20_UpkL-svjJygTscV6Et9Y1nyIgj2KlGbR2FqEDUVXrRGsNkr-4fU7b8-rrls6RCY7WkdBUhdHweSGY8p3G7lfcPPvsUig3c-amPBAHDGl-4O_6KS9bA8KSJOesjkPR1d2Sw1uB3_O7ROjXc_qON0UR7kIhMO2A32EQW27TDHgit_Dew/s512/Primera%20Federacion.png.png",Primera Federación
 http://127.0.0.1:6878/ace/getstream?id=599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
 #EXTINF:-1 tvg-name="M+ Deportes" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CPDEP.png",M+ Deportes
-http://127.0.0.1:6878/ace/getstream?id=ca4c740884a8ef8d1ddd4bc798cabdc4e0f7bb93
+http://127.0.0.1:6878/ace/getstream?id=1437bdf7c96d94598416fa86700706b0e2a12653
 #EXTINF:-1 tvg-name="M+ Deportes 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/ARTHUR.png",M+ Deportes 2
-http://127.0.0.1:6878/ace/getstream?id=b5f896829456913312c29e602cfbe1b97e2628b5
+http://127.0.0.1:6878/ace/getstream?id=b270594dac0252780d2836a2ead7898c15034925
 #EXTINF:-1 tvg-name="M+ Deportes 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP2.png",M+ Deportes 3
-http://127.0.0.1:6878/ace/getstream?id=cedf0596a7de2cdf54463aeb2f85c3b1bfc56908
+http://127.0.0.1:6878/ace/getstream?id=4f3f216005ea405b9be7feed6f3c7c0efae4aa9b
 #EXTINF:-1 tvg-name="M+ Deportes 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP3.png",M+ Deportes 4
-http://127.0.0.1:6878/ace/getstream?id=6ed72c6bb0f0b99d29d77d35892e6136e74132d4
+http://127.0.0.1:6878/ace/getstream?id=e8180673551b99741259148c8836e487dced12fd
 #EXTINF:-1 tvg-name="M+ Deportes 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/USOP11.png",M+ Deportes 5
 http://127.0.0.1:6878/ace/getstream?id=ce75d8817120565c24e16f80631188f28ee59350
 #EXTINF:-1 tvg-name="M+ Deportes 6" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MULTI8.png",M+ Deportes 6
@@ -120,8 +140,6 @@ http://127.0.0.1:6878/ace/getstream?id=a85e7e4e663910ee1d5b166335277c6d2b63bb9c
 #EXTINF:-1 tvg-name="Eurosport 1" group-title="ENLACES" tvg-logo="https://e7.pngegg.com/pngimages/350/883/png-clipart-eurosport-1-eurosport-2-television-channel-1-euro-television-blue-thumbnail.png",Eurosport 1
 http://127.0.0.1:6878/ace/getstream?id=e6487241f2c4568fea1d5c7fc1f6b778a9323526
 #EXTINF:-1 tvg-name="Eurosport 2" group-title="ENLACES" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Eurosport 2
-http://127.0.0.1:6878/ace/getstream?id=d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
-#EXTINF:-1 tvg-name="Eurosport 2" group-title="ENLACES" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Eurosport 2
 http://127.0.0.1:6878/ace/getstream?id=747e86f40c533b414f2299132aa2e04794eb233d
 #EXTINF:-1 tvg-name="Eurosport 2" group-title="ENLACES" tvg-logo="https://w7.pngwing.com/pngs/327/493/png-transparent-eurosport-1-television-channel-logo-eurosport-2-others-miscellaneous-television-text.png",Eurosport 2
 http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
@@ -129,12 +147,16 @@ http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
 http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
 #EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS.png",LALIGA TV HYPERMOTION
 http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS.png",LALIGA TV HYPERMOTION
-http://127.0.0.1:6878/ace/getstream?id=58fa59abb549b0c0c5db2b76bace34952d48e6ff
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS2.png",LALIGA TV HYPERMOTION 2
+http://127.0.0.1:6878/ace/getstream?id=c26c612aff7f3789e2810bda4c4da4499fd7abfe
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS2.png",LALIGA TV HYPERMOTION 2
+http://127.0.0.1:6878/ace/getstream?id=9695ea9034709fe0bfb269a67221bb91051f4f13
 #EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS2.png",LALIGA TV HYPERMOTION 2
 http://127.0.0.1:6878/ace/getstream?id=0e716c1089c911cf0fc531dd111c88a017d94a6a
 #EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS3.png",LALIGA TV HYPERMOTION 3
-http://127.0.0.1:6878/ace/getstream?id=6b19cb6970cb9cb9fbcd106e9f26e921a5d2ac3d
+http://127.0.0.1:6878/ace/getstream?id=ffa4a929aca8f08bbf1a3cdd057dc561a9f27612
+#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 3" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS3.png",LALIGA TV HYPERMOTION 3
+http://127.0.0.1:6878/ace/getstream?id=57d166fd59f3c7393a354f11911163897ef2b593
 #EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 4" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS4.png",LALIGA TV HYPERMOTION 4
 http://127.0.0.1:6878/ace/getstream?id=a4b1b0a338a18d9b1e2049eb57e99e702399095d
 #EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 5" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/MLIGS5.png",LALIGA TV HYPERMOTION 5
@@ -148,7 +170,7 @@ http://127.0.0.1:6878/ace/getstream?id=477b3ea6be34bfd669cc35c5cdff8b18a3ad79f8
 #EXTINF:-1 tvg-name="NBA TV" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d2/NBA_TV.svg",NBA TV
 http://127.0.0.1:6878/ace/getstream?id=b0f64a40f333ef5cc02c2b6d4a8c3f4b73dd8073
 #EXTINF:-1 tvg-name="M+ Golf" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOLF+.png",M+ Golf
-http://127.0.0.1:6878/ace/getstream?id=af797f78e6cd44e30d51144115e5acd77c010f66
+http://127.0.0.1:6878/ace/getstream?id=8a2d2c4cf52d37e2cb652794b095ff67b655791b
 #EXTINF:-1 tvg-name="M+ Golf 2" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOLF2.png",M+ Golf 2
 http://127.0.0.1:6878/ace/getstream?id=da47f2ca3853d723a66c31c648dd4d4495432b61
 #EXTINF:-1 tvg-name="Rally TV" group-title="ENLACES" tvg-logo="https://play-lh.googleusercontent.com/yGC9brvzJBdkj8D2iyr1FmtE2FOM4myhn83rWR1DsJR4jXBwpQSHa7OkS9Q1_XVqQGl-",Rally TV
@@ -156,7 +178,13 @@ http://127.0.0.1:6878/ace/getstream?id=20bbf0dd620518a3b8582d1ad5c73efb25cf4c6e
 #EXTINF:-1 tvg-name="Rally TV" group-title="ENLACES" tvg-logo="https://play-lh.googleusercontent.com/yGC9brvzJBdkj8D2iyr1FmtE2FOM4myhn83rWR1DsJR4jXBwpQSHa7OkS9Q1_XVqQGl-",Rally TV
 http://127.0.0.1:6878/ace/getstream?id=c2741ac6ffc9182b8e305d74230ccffc6ea05645
 #EXTINF:-1 tvg-name="Tennis Channel" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/250px-Tennis_Channel_logo.svg.png",Tennis Channel
-http://127.0.0.1:6878/ace/getstream?id=b0b2da22dbaa6fad767b9791cbc093793c70c8da
+http://127.0.0.1:6878/ace/getstream?id=8b4c8d497c9f7890a7639114ce9f8fe8fabe16fd
+#EXTINF:-1 tvg-name="Tennis Channel" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/250px-Tennis_Channel_logo.svg.png",Tennis Channel
+http://127.0.0.1:6878/ace/getstream?id=ace8279c2975c3c60e3194dc5051887c0ed327cf
+#EXTINF:-1 tvg-name="Tennis Channel" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/250px-Tennis_Channel_logo.svg.png",Tennis Channel
+http://127.0.0.1:6878/ace/getstream?id=35cdef9788482aef2569a13b0e6a1f5e3a6089e4
+#EXTINF:-1 tvg-name="Tennis Channel" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/250px-Tennis_Channel_logo.svg.png",Tennis Channel
+http://127.0.0.1:6878/ace/getstream?id=cd2af2a4eabf9d103fb2b69d0da781b360b74290
 #EXTINF:-1 tvg-name="Replay" group-title="ENLACES" tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/GOL.png",Replay
 http://127.0.0.1:6878/ace/getstream?id=fe2b2bc95e98dc0a5ce4523d648abaa870c261aa
 #EXTINF:-1 tvg-name="beIN SPORTS 1" group-title="ENLACES" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/20/Bein_sport_logo.png",beIN SPORTS 1
